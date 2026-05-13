@@ -1,2 +1,5 @@
+*.exe
+*.o
+*.out
+.vscode/
 build/
-.cache/
